@@ -5,9 +5,12 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
-    path: Assets/AR_Scene.unity
+  - enabled: 0
+    path: Assets/Scenes/AR_Scene.unity
     guid: 60ea54a9f52d6ec41a9a749997f5803c
+  - enabled: 1
+    path: Assets/Scenes/BalancingGame.unity
+    guid: d5f90053c5823d9498303703b7555cc9
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: d42908f0bd24b2d49807abcf1a567728, type: 2}
     UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 074e0ae639a18a748b058c655f3cb14c, type: 2}
