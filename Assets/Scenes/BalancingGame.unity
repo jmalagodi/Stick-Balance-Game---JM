@@ -359,13 +359,13 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 392116162}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c8972ec38b91a594f9c706a9d3634b34, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   balanceController: {fileID: 1458867722}
-  sensitivity: 5
+  sensitivity: 1
 --- !u!4 &392116164
 Transform:
   m_ObjectHideFlags: 0
@@ -396,7 +396,7 @@ MonoBehaviour:
   faceManager: {fileID: 1389784181}
   arCamera: {fileID: 1365547945}
   balanceController: {fileID: 1458867722}
-  maxTiltAngle: 20
+  maxTiltAngle: 30
   invertDirection: 0
 --- !u!1 &478626808
 GameObject:
@@ -1685,8 +1685,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1458867717}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.01875, z: 0}
-  m_LocalScale: {x: 0.0015, y: 0.01875, z: 0.0015}
+  m_LocalPosition: {x: 0, y: 0.625, z: 0}
+  m_LocalScale: {x: 0.05, y: 0.62500006, z: 0.05}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -1704,8 +1704,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 96d13e389dc4a4548a0720ea5ca84b63, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  controlStrength: 1
-  damping: 1.5
+  controlStrength: 40
+  damping: 0
   enableKeyboardInput: 0
   keyboardSensitivity: 1
 --- !u!54 &1458867723
@@ -1716,9 +1716,9 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1458867717}
   serializedVersion: 2
-  m_Mass: 0.01
+  m_Mass: 250
   m_Drag: 0
-  m_AngularDrag: 2
+  m_AngularDrag: 0
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 1
@@ -1827,7 +1827,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1458867717}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3045da2df156f9540a18829d84c27877, type: 3}
   m_Name: 
